@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+html { color-scheme: light; }
+body { @apply bg-[#f7f4ff] text-slate-900 antialiased; }
+.card { @apply rounded-2xl border border-slate-200 bg-white backdrop-blur; }
+.input { @apply w-full rounded-xl border border-slate-300 bg-slate-100 px-3 py-2 text-sm outline-none focus:border-violet-500 focus:ring-2 focus:ring-violet-500/30; }
+.btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-3 py-2 text-sm font-medium transition active:scale-95 disabled:opacity-50; }
